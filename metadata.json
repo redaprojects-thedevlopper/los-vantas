@@ -1,0 +1,6 @@
+{
+  "name": "Los Vista: Open World Simulator",
+  "description": "A sunlit 3D open-world city and real-life simulator with seamless driving, on-foot exploration, dynamic police chases, jobs, properties, and procedural Web Audio radio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
